@@ -147,7 +147,7 @@ export default function Frontend() {
         };
 
         // const url = "http://localhost:5000/predict";
-        const url = "https://loan-prediction-3-0wk9.onrender.com/predict";
+        const url = "https://loan-prediction-testing.onrender.com/predict";
         fetch(url, {
             headers: {
                 Accept: "application/json",
